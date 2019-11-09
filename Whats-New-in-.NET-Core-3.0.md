@@ -23,7 +23,7 @@
 
 ## .NET Standard 2.1
 
-
+## Other Notable Improvements
 * Performance is improved
 
 * .NET Core apps now have executables by default
