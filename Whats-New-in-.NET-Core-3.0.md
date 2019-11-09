@@ -20,8 +20,8 @@
 * Blazor
 * HTTP/2 by default
 * Generic Host instead of WebHostBuilder
-Host Configuration Changes from ASPNETCORE_ to DOTNET_
-Startup Constructor Injection can onl accept IHostEnvironment, IConfiguration and IWebHostEnvironment
+** Host Configuration Changes from ASPNETCORE_ to DOTNET_
+** Startup Constructor Injection can onl accept IHostEnvironment, IConfiguration and IWebHostEnvironment
 * Kestrel configuration has been updated for the Generic Host migration
 * New JSON Serialisation
 * Worker Service and Worker SDK
