@@ -20,12 +20,12 @@
 * Blazor
 * HTTP/2 by default
 * Generic Host instead of WebHostBuilder
-** Host Configuration Changes from ASPNETCORE_ to DOTNET_
-** Startup Constructor Injection can onl accept IHostEnvironment, IConfiguration and IWebHostEnvironment
+[] Host Configuration Changes from ASPNETCORE_ to DOTNET_
+[] Startup Constructor Injection can onl accept IHostEnvironment, IConfiguration and IWebHostEnvironment
 * Kestrel configuration has been updated for the Generic Host migration
 * New JSON Serialisation
 * Worker Service and Worker SDK
-new app template for long running services in .net
+[] new app template for long running services in .net
 * gRPC
 * IdentityServer4 Support
 * Certificate and Kerberos Authentication
@@ -36,7 +36,7 @@ health checks use endpoint routing
 * Improved IIS Error reporting
 * Forwarded Headers Middleware improvements
 * Performance Improvements 
-Memory usage reduction in DI, WebSocket Connection, Https Connecction, JSON Serialization and Form Parsing
+[] Memory usage reduction in DI, WebSocket Connection, Https Connecction, JSON Serialization and Form Parsing
 * NetwonSoft.Json and Entity Framework Core libs are removd from shared framework
 
 ## Entity Framework Core 3.0
@@ -57,8 +57,8 @@ Memory usage reduction in DI, WebSocket Connection, Https Connecction, JSON Seri
 * HTTP/2 support
 
 * Cryptographic Key Import/Export 
-RSA, DSA, ECDsa and ECDiffieHellman support more formats x.509, PKCS#8 and PKCS#1
-Support for AES-GCM and AES-CCM cipher supports are added
+[] RSA, DSA, ECDsa and ECDiffieHellman support more formats x.509, PKCS#8 and PKCS#1
+[] Support for AES-GCM and AES-CCM cipher supports are added
 
 * .NET Platform Dependent Intrinsics 
-APIs have been added to allow acces to Perf oriented CPU instructions like SIMD
+[] APIs have been added to allow acces to Perf oriented CPU instructions like SIMD
