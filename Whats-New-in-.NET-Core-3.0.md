@@ -16,8 +16,28 @@
 * Stackalloc in nested expressions
 * Interpolated verbatim string improvements
 
-
 ## ASP.NET Core 3.0
+* Blazor
+* HTTP/2 by default
+* Generic Host instead of WebHostBuilder
+- Host Configuration Changes from ASPNETCORE_ to DOTNET_
+- Startup Constructor Injection can onl accept IHostEnvironment, IConfiguration and IWebHostEnvironment
+* Kestrel configuration has been updated for the Generic Host migration
+* New JSON Serialisation
+* Worker Service and Worker SDK
+- new app template for long running services in .net
+* gRPC
+* IdentityServer4 Support
+* Certificate and Kerberos Authentication
+* Health Checks
+- health checks use endpoint routing
+* Endpoint Routing improved
+* Pipes on HttpContext
+* Improved IIS Error reporting
+* Forwarded Headers Middleware improvements
+* Performance Improvements 
+- Memory usage reduction in DI, WebSocket Connection, Https Connecction, JSON Serialization and Form Parsing
+* NetwonSoft.Json and Entity Framework Core libs are removd from shared framework
 
 ## Entity Framework Core 3.0
 
